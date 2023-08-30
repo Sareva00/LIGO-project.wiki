@@ -3,7 +3,10 @@
 In my project I will study which are the events still not detected by the LIGO-VIRGO_KAGRA detectors
 
 You can find the report of my project at the following link: 
+Google doc
 https://docs.google.com/document/d/18W1lsSbZJw0wQ84oo4v4R8BfVLCITx1QUTWMwzkRCLg/edit?pli=1
+Overleaf
+https://www.overleaf.com/read/xdxqpjptyhyj
 
 ## References
 - GWTC-1 catalog: [ref](https://arxiv.org/abs/1811.12907)
