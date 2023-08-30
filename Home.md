@@ -2,13 +2,16 @@
 
 In my project I will study which are the events still not detected by the LIGO-VIRGO_KAGRA detectors
 
-You can find the report of my project at the following link: (on overleaf)
+You can find the report of my project at the following link: 
+https://docs.google.com/document/d/18W1lsSbZJw0wQ84oo4v4R8BfVLCITx1QUTWMwzkRCLg/edit?pli=1
 
 ## References
-- GWTC-1 catalog: ref
-- GWTC-2 catalog: ref
-- GWTC-3 catalog: ref
-- <other>
+- GWTC-1 catalog: [ref](https://arxiv.org/abs/1811.12907)
+- GWTC-2 catalog: [ref](https://arxiv.org/abs/2010.14527)
+- GWTC-2.1 catalog: [ref](https://arxiv.org/abs/2108.01045)
+- GWTC-3 catalog: [ref](https://arxiv.org/abs/2111.03606)
+- Properies dataset: https://gwosc.org/
+
 
 ## Studies
 <links to other wiki pages, notebooks, summaries, and all other work done>
