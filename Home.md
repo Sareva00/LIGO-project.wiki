@@ -10,7 +10,7 @@ Overleaf
 https://www.overleaf.com/read/xdxqpjptyhyj
 
 Google colab notebooks for PyCBC:
-- trying to reprodure GW151012: https://colab.research.google.com/drive/1BDDkq8XxmcEaRCn0tz5KyImbb8nwBOyU?usp=sharing
+- trying to reprodure GW150914: https://colab.research.google.com/drive/1BDDkq8XxmcEaRCn0tz5KyImbb8nwBOyU?usp=sharing
 
 
 ## References
