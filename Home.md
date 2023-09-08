@@ -9,6 +9,10 @@ https://docs.google.com/document/d/18W1lsSbZJw0wQ84oo4v4R8BfVLCITx1QUTWMwzkRCLg/
 Overleaf
 https://www.overleaf.com/read/xdxqpjptyhyj
 
+Google colab notebooks for PyCBC:
+- trying to reprodure GW151012: https://colab.research.google.com/drive/1BDDkq8XxmcEaRCn0tz5KyImbb8nwBOyU?usp=sharing
+
+
 ## References
 - GWTC-1 catalog: [ref](https://arxiv.org/abs/1811.12907)
 - GWTC-2 catalog: [ref](https://arxiv.org/abs/2010.14527)
