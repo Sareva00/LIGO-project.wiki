@@ -10,7 +10,9 @@ Overleaf
 https://www.overleaf.com/read/xdxqpjptyhyj
 
 Google colab notebooks for PyCBC:
-- trying to reprodure GW150914: https://colab.research.google.com/drive/1BDDkq8XxmcEaRCn0tz5KyImbb8nwBOyU?usp=sharing
+- trying to elaborate signal GW150914: https://colab.research.google.com/drive/1BDDkq8XxmcEaRCn0tz5KyImbb8nwBOyU?usp=sharing
+- trying to create a signal for GW150914 and compare with matched filtering: https://colab.research.google.com/drive/1vZzpF95hHzLeXM_3oOh6fpQGE1XEcMQc
+- trying to create a signal and do the fft: https://colab.research.google.com/drive/1V8SZzX22PMiJrN7NJm8Ii9bRr2d8HiFT#scrollTo=OmN7e7SAWxNg
 
 
 ## References
